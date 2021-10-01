@@ -1,4 +1,3 @@
-Welcome to the bluej-apps21-AlFox98 wiki!
 # Alastair Fox
 ## Student ID: 21920523
 ## Course: BSc (Hons) Computing
