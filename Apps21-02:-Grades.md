@@ -80,8 +80,8 @@ The text file should be stored in the repository, and a link to that file added 
 
 <em>To be added by the student</em>
 
-[Link to the Terminal Window Tests Stage 1]()     
-[Link to the Terminal Window Tests Stage 2]()
+[Link to the Terminal Window Tests Stage 1](https://github.com/BNU-CO452/bluej-apps21-AlFox98/blob/master/app212-grades/tests/Test%201%20Stage%201%20Screenshot.PNG)     
+[Link to the Terminal Window Tests Stage 2](https://github.com/BNU-CO452/bluej-apps21-AlFox98/blob/master/app212-grades/tests/Test%201%20Stage%202%20Screenshot.PNG)
 
 ## Real Marking System
 ![BNU-CMS](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/bnu-cms.jpg)
