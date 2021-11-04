@@ -96,8 +96,8 @@ A list of 5 possible limitations of its functionality or improvements that could
 
 <em>To be Added by the student</em>
 
-1. Feature/Improvement/Limitation
-2. Feature/Improvement/Limitation
-3. Feature/Improvement/Limitation
-4. Feature/Improvement/Limitation
-5. Feature/Improvement/Limitation
+1. The program doesn't have a user interface.
+2. When printing a student's modules, they don't line up correctly with the headings.
+3. There is currently no error message or condition when a mark of higher than 100 is entered for a module.
+4. Currently the credit for each module is set to 15, even though some modules can have a higher credit.
+5. There is no error message when trying to add more than 4 modules to a course.
