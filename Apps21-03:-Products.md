@@ -50,6 +50,7 @@ Test your app by:-
 
 ![Product Tests](https://github.com/BNU-CO452/bluej-apps21-AlFox98/blob/master/app213-products/tests/Test%201%20Stage%201%20Screenshot%202.PNG)
 
+[A Link to the Terminal Window Printout of Tests Stage 1](https://github.com/BNU-CO452/bluej-apps21-AlFox98/blob/master/app213-products/tests/Test%201%20Stage%201.txt)   
 
 ### Stage 2: Testing StockDemo
 Test stage 2 of your app by:-
@@ -64,8 +65,7 @@ Test stage 2 of your app by:-
 9. List all products whose stock levels are below a set level
 
 ![Product Tests](https://github.com/BNU-CO452/bluej-apps21-AlFox98/blob/master/app213-products/tests/Test%201%20Stage%202%20Screenshot.PNG)
-
-[A Link to the Terminal Window Printout of Tests Stage 1](https://github.com/BNU-CO452/bluej-apps21-AlFox98/blob/master/app213-products/tests/Test%201%20Stage%201.txt)     
+  
 [A Link to the Terminal Window Printout of Tests Stage 2](https://github.com/BNU-CO452/bluej-apps21-AlFox98/blob/master/app213-products/tests/Test%201%20Stage%202.txt)     
 
 ## Evaluation
