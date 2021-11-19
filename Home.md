@@ -5,6 +5,6 @@
 1. [App21-01-Enrollments](https://github.com/BNU-CO452/bluej-apps21-AlFox98/wiki/App21-01-Student-Enrolments)   
 2. [App21-02-Grades](https://github.com/BNU-CO452/bluej-apps21-AlFox98/wiki/Apps21-02:-Grades)   
 3. [App21-03-Products](https://github.com/BNU-CO452/bluej-apps21-AlFox98/wiki/Apps21-03:-Products)
-4. [App21-04-Stock]()
+4. [App21-04-Stock](https://github.com/BNU-CO452/bluej-apps21-AlFox98/wiki/App21-04:-Stock-Application)
 5. [App21-05-Songs]()
 5. [App21-06-Zuul]()
