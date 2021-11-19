@@ -94,8 +94,9 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 | 11 | Re-stock Products | "re-stock", quantity = 1 | List of products re-stocked |  | |
 
 *The student must provide a link to a text file recording (or recordings) of this testing from a terminal window*   
-
-[Tests 1 to 6.txt]()   
+![Tests 1 to 6](https://github.com/BNU-CO452/bluej-apps21-AlFox98/blob/master/app214-stock/tests/Tests%201-6.PNG)
+[Tests 1 to 6.txt](https://github.com/BNU-CO452/bluej-apps21-AlFox98/blob/master/app214-stock/tests/Tests%201-6.txt)
+![Tests 7 to 11]()
 [Tests 7 to 11.txt]()   
 
 ## Evaluation (10  Marks)
